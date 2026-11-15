@@ -16,22 +16,46 @@ public class CommonMod {
 
         RegisterFunctions.registerTextures(Constants.MOD_ID, EntityType.CHICKEN, "autumn", "flannel_chicken", 1);
         RegisterFunctions.registerReplacement(Constants.MOD_ID, EntityType.CHICKEN, "autumn", "flannel_chicken", "*", "flannel_chicken");
+        RegisterFunctions.registerReplacement(Constants.MOD_ID, EntityType.CHICKEN, "autumn", "flannel_chicken", "entity/chicken/chicken_cold_baby", "flannel_chicken_any_baby");
+        RegisterFunctions.registerReplacement(Constants.MOD_ID, EntityType.CHICKEN, "autumn", "flannel_chicken", "entity/chicken/chicken_temperate_baby", "flannel_chicken_any_baby");
+        RegisterFunctions.registerReplacement(Constants.MOD_ID, EntityType.CHICKEN, "autumn", "flannel_chicken", "entity/chicken/chicken_warm_baby", "flannel_chicken_any_baby");
         RegisterFunctions.registerTextures(Constants.MOD_ID, EntityType.CHICKEN, "autumn", "orange_chicken", 1);
         RegisterFunctions.registerReplacement(Constants.MOD_ID, EntityType.CHICKEN, "autumn", "orange_chicken", "*", "orange_chicken");
+        RegisterFunctions.registerReplacement(Constants.MOD_ID, EntityType.CHICKEN, "autumn", "orange_chicken", "entity/chicken/chicken_cold_baby", "orange_chicken_any_baby");
+        RegisterFunctions.registerReplacement(Constants.MOD_ID, EntityType.CHICKEN, "autumn", "orange_chicken", "entity/chicken/chicken_temperate_baby", "orange_chicken_any_baby");
+        RegisterFunctions.registerReplacement(Constants.MOD_ID, EntityType.CHICKEN, "autumn", "orange_chicken", "entity/chicken/chicken_warm_baby", "orange_chicken_any_baby");
 
         RegisterFunctions.registerTextures(Constants.MOD_ID, EntityType.CHICKEN, "spring", "cherry_blossom_chicken", 1);
         RegisterFunctions.registerReplacement(Constants.MOD_ID, EntityType.CHICKEN, "spring", "cherry_blossom_chicken", "*", "cherry_blossom_chicken");
+        RegisterFunctions.registerReplacement(Constants.MOD_ID, EntityType.CHICKEN, "spring", "cherry_blossom_chicken", "entity/chicken/chicken_cold_baby", "cherry_blossom_chicken_any_baby");
+        RegisterFunctions.registerReplacement(Constants.MOD_ID, EntityType.CHICKEN, "spring", "cherry_blossom_chicken", "entity/chicken/chicken_temperate_baby", "cherry_blossom_chicken_any_baby");
+        RegisterFunctions.registerReplacement(Constants.MOD_ID, EntityType.CHICKEN, "spring", "cherry_blossom_chicken", "entity/chicken/chicken_warm_baby", "cherry_blossom_chicken_any_baby");
         RegisterFunctions.registerTextures(Constants.MOD_ID, EntityType.CHICKEN, "spring", "flower_chicken", 1);
         RegisterFunctions.registerReplacement(Constants.MOD_ID, EntityType.CHICKEN, "spring", "flower_chicken", "*", "flower_chicken");
+        RegisterFunctions.registerReplacement(Constants.MOD_ID, EntityType.CHICKEN, "spring", "flower_chicken", "entity/chicken/chicken_cold_baby", "flower_chicken_any_baby");
+        RegisterFunctions.registerReplacement(Constants.MOD_ID, EntityType.CHICKEN, "spring", "flower_chicken", "entity/chicken/chicken_temperate_baby", "flower_chicken_any_baby");
+        RegisterFunctions.registerReplacement(Constants.MOD_ID, EntityType.CHICKEN, "spring", "flower_chicken", "entity/chicken/chicken_warm_baby", "flower_chicken_any_baby");
 
         RegisterFunctions.registerTextures(Constants.MOD_ID, EntityType.CHICKEN, "summer", "midsommar_chicken", 1);
         RegisterFunctions.registerReplacement(Constants.MOD_ID, EntityType.CHICKEN, "summer", "midsommar_chicken", "*", "midsommar_chicken");
+        RegisterFunctions.registerReplacement(Constants.MOD_ID, EntityType.CHICKEN, "summer", "midsommar_chicken", "entity/chicken/chicken_cold_baby", "midsommar_chicken_any_baby");
+        RegisterFunctions.registerReplacement(Constants.MOD_ID, EntityType.CHICKEN, "summer", "midsommar_chicken", "entity/chicken/chicken_temperate_baby", "midsommar_chicken_any_baby");
+        RegisterFunctions.registerReplacement(Constants.MOD_ID, EntityType.CHICKEN, "summer", "midsommar_chicken", "entity/chicken/chicken_warm_baby", "midsommar_chicken_any_baby");
         RegisterFunctions.registerTextures(Constants.MOD_ID, EntityType.CHICKEN, "summer", "watermelon_chicken", 1);
         RegisterFunctions.registerReplacement(Constants.MOD_ID, EntityType.CHICKEN, "summer", "watermelon_chicken", "*", "watermelon_chicken");
+        RegisterFunctions.registerReplacement(Constants.MOD_ID, EntityType.CHICKEN, "summer", "watermelon_chicken", "entity/chicken/chicken_cold_baby", "watermelon_chicken_any_baby");
+        RegisterFunctions.registerReplacement(Constants.MOD_ID, EntityType.CHICKEN, "summer", "watermelon_chicken", "entity/chicken/chicken_temperate_baby", "watermelon_chicken_any_baby");
+        RegisterFunctions.registerReplacement(Constants.MOD_ID, EntityType.CHICKEN, "summer", "watermelon_chicken", "entity/chicken/chicken_warm_baby", "watermelon_chicken_any_baby");
 
         RegisterFunctions.registerTextures(Constants.MOD_ID, EntityType.CHICKEN, "winter", "frozen_chicken", 1);
         RegisterFunctions.registerReplacement(Constants.MOD_ID, EntityType.CHICKEN, "winter", "frozen_chicken", "*", "frozen_chicken");
+        RegisterFunctions.registerReplacement(Constants.MOD_ID, EntityType.CHICKEN, "winter", "frozen_chicken", "entity/chicken/chicken_cold_baby", "frozen_chicken_any_baby");
+        RegisterFunctions.registerReplacement(Constants.MOD_ID, EntityType.CHICKEN, "winter", "frozen_chicken", "entity/chicken/chicken_temperate_baby", "frozen_chicken_any_baby");
+        RegisterFunctions.registerReplacement(Constants.MOD_ID, EntityType.CHICKEN, "winter", "frozen_chicken", "entity/chicken/chicken_warm_baby", "frozen_chicken_any_baby");
         RegisterFunctions.registerTextures(Constants.MOD_ID, EntityType.CHICKEN, "winter", "snow_covered_chicken", 1);
         RegisterFunctions.registerReplacement(Constants.MOD_ID, EntityType.CHICKEN, "winter", "snow_covered_chicken", "*", "snow_covered_chicken");
+        RegisterFunctions.registerReplacement(Constants.MOD_ID, EntityType.CHICKEN, "winter", "snow_covered_chicken", "entity/chicken/chicken_cold_baby", "snow_covered_chicken_any_baby");
+        RegisterFunctions.registerReplacement(Constants.MOD_ID, EntityType.CHICKEN, "winter", "snow_covered_chicken", "entity/chicken/chicken_temperate_baby", "snow_covered_chicken_any_baby");
+        RegisterFunctions.registerReplacement(Constants.MOD_ID, EntityType.CHICKEN, "winter", "snow_covered_chicken", "entity/chicken/chicken_warm_baby", "snow_covered_chicken_any_baby");
     }
 }
