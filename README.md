@@ -1,0 +1,9 @@
+# Maple's Chickens | Seasonal Variants
+
+Minecraft 26.4.0 | Version 2.1
+
+Download the mod here! :)
+
+CurseForge: https://curseforge.com/minecraft/mc-mods/maples-chickens-seasonal-variants
+
+Modrinth: https://modrinth.com/mod/maples-chickens-seasonal-variants
